@@ -201,6 +201,6 @@ First argument must be a String (text) or variable and the second one can (not c
 
 delete an entry of an Object ( see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete).
 
-First argument should be the [« return from Object »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) associated with a 
+First argument should be the [« return from Object »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) block associated with a [« ... before  ... »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#-before---block) block 
 
 ***
