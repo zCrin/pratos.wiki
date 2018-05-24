@@ -68,6 +68,16 @@ You can pick from the list an action that Pratos will execute.
 
 ***
 
+#### « OPTIONAME : ...» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/217C6F5A-290A-417A-AE7F-601C720C61DE.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
+
+Allows you to do something to a plugin (delete,activate,desactivate)
+
+> At Pratos next reboot, this command will be run and to see the change, Pratos needs to reboot again (the change appears at the second reboot).
+
+***
+
 ### Category : Others
 
 #### « Afficher ...» block
