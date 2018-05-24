@@ -109,3 +109,13 @@ Returns the value of the element within an Object.
 First argument must be an Object and the second one must be this block ...
 
 ***
+
+#### « before  » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/A7402116-E1BC-49D8-A705-38B10B9AA541.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Must be use in the [return from object ](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) block.
+
+First argument must be a String (text) or variable and the second one can (not compulsory) be another of this block.
+
+***
