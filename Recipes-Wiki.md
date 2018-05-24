@@ -16,6 +16,7 @@ Categories :
    * [« Excuter »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#excuter-block)
 * [Object (JS)](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--object-js)
    * [« return from Object »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block)
+   * [« before »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
 ## Blocks use :
 
 ### Category : Homebridge
@@ -50,21 +51,21 @@ You can pick from the list an action that Pratos will execute.
 
 ### Category : Others
 
-#### « Afficher » block
+#### « Afficher ...» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/F2CE1876-3B25-48CF-80AB-EB6305938890.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
 Allows you to write in the console (in the file access.log) the content of a variable or a text, Object...
 
 ***
-#### « Supprimer intervalle» block
+#### « Supprimer intervalle ...» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/C05F577D-BE34-4A18-A67F-874330A1C809.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
 Allows you to remove an interval set with the previous block.
 
 ***
-#### « requête » block
+#### « requête ... {}» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/B9630C36-DB6F-4A1A-A7C9-292248C416E6.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
@@ -79,16 +80,25 @@ Then you will be able to find the answer in the in the new variable __`requestAn
 ‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
 
 ***
-#### « Tous les  » block
+#### « Tous les  ... {}» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/D84C5467-2099-4040-8D9E-22918E9A7635.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
 Allows you to set a CronJob (an action that will be delayed). You can generate a cronjob using the website https://crontab-generator.org/ (use a space as command) and copy the five first “words” 
 > Ex : `* * */5 * *` means every 5 days
 Set the actions you want to be delayed in the block
+
+***
+#### « Après ... millisecondes {}» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/7B388FFE-695B-4C30-A71E-8D7CC0555707.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
+
+Allows you to execute some code after x milliseconds.
+
+Set the actions you want to be delayed in the block
 ***
 
-#### « Excuter » block
+#### « Excuter ... {}» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/D20EB9B2-2F6E-4F0E-A9A6-39833C81A339.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
@@ -110,12 +120,12 @@ First argument must be an Object and the second one must be this block [« befor
 
 ***
 
-#### « before  » block
+#### « ... before  ... » block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/A7402116-E1BC-49D8-A705-38B10B9AA541.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
 
 Must be use in the [return from object ](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) block.
 
-First argument must be a String (text) or variable and the second one can (not compulsory) be another of this block ( before) or nothing. The idea is to go deeper in the Object so if `hello` is in `world` wich in the Object `test` we will use the Object Test and then we will use this block with `world` then another of this block with `hello` and nothing after
+First argument must be a String (text) or variable and the second one can (not compulsory) be another of this block ( before) or nothing. The idea is to go deeper in the Object so if `hello` is in `world` wich in the Object `test` we will use the Object Test and then we will use this block with `world` then another of this block with `hello` and nothing after.
 
 ***
