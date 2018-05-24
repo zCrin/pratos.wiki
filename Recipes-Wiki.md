@@ -10,6 +10,12 @@ Categories :
    * [« Pratos : »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#pratos--block)
 * [Others](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--others)
    * [« Afficher »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#afficher-block)
+   * [« Supprimer intervalle»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#supprimerintervalle-block)
+   * [« requête »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#requ%C3%AAte--block)
+   * [« Tous les »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#tous-les--block)
+   * [« Excuter »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#excuter-block)
+* [Object (JS)](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--object-js)
+   * [« return from Object »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block)
 ## Blocks use :
 
 ### Category : Homebridge
