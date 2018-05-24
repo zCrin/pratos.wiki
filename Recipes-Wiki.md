@@ -164,6 +164,16 @@ You’ll find all the data in the new __`data`__ variable.
 ⚠️ An error might be output if something already listen to this device.
 ***
 ### Category : Object (JS)
+#### « Objet(...)  » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/4812EEDC-3FEC-4089-9F3A-FEEE8DF2E86D.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Allows you to declare a new Object.
+
+First argument is not compulsory but can only be [« ... »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
+
+To learn more about Objects : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object
+*** 
 
 #### « return from Object  » block
 
