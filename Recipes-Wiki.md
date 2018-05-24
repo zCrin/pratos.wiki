@@ -85,7 +85,7 @@ returns the number of milliseconds elapsed since January 1, 1970 00:00:00 UTC.
 To learn more about it : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now
 
 ***
-#### « Toutes les  ... millisecondes {}» block
+#### « Toutes les ... millisecondes {}» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/35C0D9F8-158A-4DAF-B5FA-D55DEE6103B6.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
@@ -96,7 +96,7 @@ Run code within the code every x milliseconds. Can be unset using the [« Suppr
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/C05F577D-BE34-4A18-A67F-874330A1C809.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
-Allows you to remove an interval set with the previous block.
+Allows you to remove an interval set [« Toutes les ... millisecondes {}»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki/_edit#toutes-les--millisecondes--block) block.
 
 ***
 #### « requête ... {}» block
