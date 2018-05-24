@@ -3,9 +3,9 @@
 Pratos allows you to create automation ! Go in the section **Settings>Recipes** and click on _“New Recipe”._ to start writing a new recipe. The recipe generator uses _Blockly_ by Google. It allows you to write recipes using different blocks. Under this section you will find how to use original blocks but you can add others download specific Pratos Plugins.
 
 Categories :
-* Homebridge 
-   * « Allumer » and « Éteindre »
-   * « état de »
+* [Homebridge](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--homebridge) 
+   * [« Allumer » and « Éteindre »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki/#allumer-and-%C3%89teindre-blocks)
+   * [« état de »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#%C3%A9tat-de-block)
 
 ## Blocks use :
 
