@@ -8,7 +8,7 @@ Pratos allows you to create automation ! Go in the section **Settings>Recipes** 
 
 #### « Allumer » and « Éteindre » blocks  
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/turnOn.png?raw=true"  id="logo" alt="logo" height="40px" ><img src="https://github.com/zCrin/pratos_doc/blob/master/turnOff.png?raw=true"  id="logo" alt="logo" height="40px" > 
+<img src="https://github.com/zCrin/pratos_doc/blob/master/turnOn.png?raw=true"  id="logo" alt="logo" height="30px" ><img src="https://github.com/zCrin/pratos_doc/blob/master/turnOff.png?raw=true"  id="logo" alt="logo" height="30px" > 
 
 If homebridge is correctly configured, you can pick a switchable device in the list `OPTIONNAME`. 
 You only have to choose the object name from the list and be careful not to change it in config.json of homebridge.
@@ -17,7 +17,7 @@ Remember in French _Allumer = Turn On_ and _Eteindre = Turn Off_
 ***
 #### « état de » block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/E1E6C140-F421-4298-9D17-20065C569F6A.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/E1E6C140-F421-4298-9D17-20065C569F6A.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
 This block is used to return the state of any object. The result can be found in the new variable __`state`__.
 
@@ -28,7 +28,7 @@ This block is used to return the state of any object. The result can be found in
 
 #### « Pratos : » block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/E5B1A0AB-F403-4B3E-BB9F-1FF95EC9FEA1.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/E5B1A0AB-F403-4B3E-BB9F-1FF95EC9FEA1.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
 You can pick from the list an action that Pratos will execute.
 
@@ -38,21 +38,21 @@ You can pick from the list an action that Pratos will execute.
 
 #### « Afficher » block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/F2CE1876-3B25-48CF-80AB-EB6305938890.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/F2CE1876-3B25-48CF-80AB-EB6305938890.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
 Allows you to write in the console (in the file access.log) the content of a variable or a text, Object...
 
 ***
 #### « Supprimer intervalle» block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/C05F577D-BE34-4A18-A67F-874330A1C809.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/C05F577D-BE34-4A18-A67F-874330A1C809.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
 Allows you to remove an interval set with the previous block.
 
 ***
 #### « requête » block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/B9630C36-DB6F-4A1A-A7C9-292248C416E6.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/B9630C36-DB6F-4A1A-A7C9-292248C416E6.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
 Allows you to make a request to an URI. _The first argument must be an Object_
 
@@ -67,7 +67,7 @@ Then you will be able to find the answer in the in the new variable __`requestAn
 ***
 #### « Tous les  » block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/D84C5467-2099-4040-8D9E-22918E9A7635.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/D84C5467-2099-4040-8D9E-22918E9A7635.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
 Allows you to set a CronJob (an action that will be delayed). You can generate a cronjob using the website https://crontab-generator.org/ (use a space as command) and copy the five first “words” 
 > Ex : `* * */5 * *` means every 5 days
@@ -76,11 +76,22 @@ Set the actions you want to be delayed in the block
 
 #### « Excuter » block
 
-<img src="https://github.com/zCrin/pratos_doc/blob/master/D20EB9B2-2F6E-4F0E-A9A6-39833C81A339.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
+<img src="https://github.com/zCrin/pratos_doc/blob/master/D20EB9B2-2F6E-4F0E-A9A6-39833C81A339.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
 Allows you to execute a command and get its response in the __`réponse`__ variable and in case of an error, the __`erreur`__ variable will hold the answer.
 
 ‼️ __don’t rename those variables and never use them outside the block__ ‼️ 
 
 ⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
+***
+### Category : Object (JS)
+
+#### « return from Object  » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/B7D62027-DFDC-4B47-8655-0E832EB87E15.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Returns the value of the element within an Object.
+
+First argument must be an Object and the second one must be this block ...
+
 ***
