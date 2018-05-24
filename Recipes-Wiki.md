@@ -6,7 +6,10 @@ Categories :
 * [Homebridge](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--homebridge) 
    * [« Allumer » and « Éteindre »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki/#allumer-and-%C3%89teindre-blocks)
    * [« état de »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#%C3%A9tat-de-block)
-* [Pratos](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--Pratos)
+* [Pratos](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--pratos)
+   * [« Pratos : »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#pratos--block)
+* [Others](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--others)
+   * [« Afficher »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#afficher-block)
 ## Blocks use :
 
 ### Category : Homebridge
