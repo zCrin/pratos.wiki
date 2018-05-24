@@ -4,24 +4,24 @@ Pratos allows you to create automation ! Go in the section **Settings>Recipes** 
 
 Categories :
 * [Homebridge](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--homebridge) 
-   * [« Allumer » and « Éteindre »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki/#allumer-and-%C3%89teindre-blocks)
-   * [« état de »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#%C3%A9tat-de-block)
+   * [« Allumer ...» and « Éteindre ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki/#allumer-and-%C3%89teindre-blocks)
+   * [« état de ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#%C3%A9tat-de-block)
 * [Pratos](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--pratos)
-   * [« Pratos : »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#pratos--block)
+   * [« Pratos : ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#pratos--block)
 * [Others](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--others)
-   * [« Afficher »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#afficher-block)
-   * [« Supprimer intervalle»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#supprimerintervalle-block)
-   * [« requête »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#requ%C3%AAte--block)
-   * [« Tous les »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#tous-les--block)
-   * [« Excuter »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#excuter-block)
+   * [« Afficher ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#afficher-block)
+   * [« Supprimer intervalle ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#supprimerintervalle-block)
+   * [« requête ... {}»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#requ%C3%AAte--block)
+   * [« Tous les ... {}»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#tous-les--block)
+   * [« Excuter ... {}»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#excuter-block)
 * [Object (JS)](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#category--object-js)
    * [« return from Object »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block)
-   * [« before »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
+   * [« ... before ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
 ## Blocks use :
 
 ### Category : Homebridge
 
-#### « Allumer » and « Éteindre » blocks  
+#### « Allumer ...» and « Éteindre ...» blocks  
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/turnOn.png?raw=true"  id="logo" alt="logo" height="30px" ><img src="https://github.com/zCrin/pratos_doc/blob/master/turnOff.png?raw=true"  id="logo" alt="logo" height="30px" > 
 
@@ -30,7 +30,7 @@ You only have to choose the object name from the list and be careful not to chan
 
 Remember in French _Allumer = Turn On_ and _Eteindre = Turn Off_
 ***
-#### « état de » block
+#### « état de ...» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/E1E6C140-F421-4298-9D17-20065C569F6A.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
 
@@ -41,7 +41,7 @@ This block is used to return the state of any object. The result can be found in
 ***
 ### Category : Pratos
 
-#### « Pratos : » block
+#### « Pratos : ...» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/E5B1A0AB-F403-4B3E-BB9F-1FF95EC9FEA1.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
@@ -56,6 +56,14 @@ You can pick from the list an action that Pratos will execute.
 <img src="https://github.com/zCrin/pratos_doc/blob/master/F2CE1876-3B25-48CF-80AB-EB6305938890.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
 Allows you to write in the console (in the file access.log) the content of a variable or a text, Object...
+
+***
+#### « date d’aujourd’hui» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/78A1D782-1EE3-48E9-8F82-0DB3730A8FD0.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
+
+returns the number of milliseconds elapsed since January 1, 1970 00:00:00 UTC.
+To learn more about it : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now
 
 ***
 #### « Supprimer intervalle ...» block
