@@ -39,6 +39,17 @@ This block is used to return the state of any object. The result can be found in
 ‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
 
 ***
+#### « température de ...» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/59C8E23E-74A5-4711-9B10-64C152BD7230.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
+
+Same as [« état de ...»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#%C3%A9tat-de-block) but only for thermometers and it will strip the Celsius degree symbol to output only a figure (number).
+ 
+The result can be found in the new variable __`temp`__.
+
+‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
+
+***
 ### Category : Pratos
 
 #### « Pratos : ...» block
