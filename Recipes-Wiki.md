@@ -43,6 +43,13 @@ You can pick from the list an action that Pratos will execute.
 Allows you to write in the console (in the file access.log) the content of a variable or a text, Object...
 
 ***
+#### « Supprimer intervalle» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/C05F577D-BE34-4A18-A67F-874330A1C809.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Allows you to remove an interval set with the previous block.
+
+***
 
 #### « Tous les  » block
 
@@ -57,7 +64,7 @@ Set the actions you want to be delayed in the block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/D20EB9B2-2F6E-4F0E-A9A6-39833C81A339.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
 
-Allows you to execute a command and get its response in the __`réponse`__ and in case of an error, the __`erreur`__ variable will hold the answer.
+Allows you to execute a command and get its response in the __`réponse`__ variable and in case of an error, the __`erreur`__ variable will hold the answer.
 
 ‼️ __don’t rename those variables and never use them outside the block__ ‼️ 
 ⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
