@@ -50,6 +50,14 @@ The result can be found in the new variable __`temp`__.
 ‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
 
 ***
+#### « quand ... est ...» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/4E5A369B-A271-4EF3-9A6E-0AEEF5AC0E70.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
+
+This block is triggered by an event when a specific device state changes.
+
+First argument is the device name and the second one is the new state (in French _Activé = On_ and _Désactivé = Off_ 
+***
 ### Category : Pratos
 
 #### « Pratos : ...» block
@@ -114,6 +122,7 @@ Set the actions you want to be delayed in the block
 
 Execute an action at a specific datetime.
 > Format : le Day/Month/Year à Hours:Minutes:Seconds
+
 Set the actions you want to be delayed in the block
 
 ***
