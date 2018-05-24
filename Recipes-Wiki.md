@@ -48,8 +48,17 @@ Allows you to write in the console (in the file access.log) the content of a var
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/D84C5467-2099-4040-8D9E-22918E9A7635.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
 
-Allows you to set a CronJob (an action that will be delayed). You can generate a cronjob using the website
-
-https://crontab-generator.org/ (use a space as command) and copy the five first “words” 
+Allows you to set a CronJob (an action that will be delayed). You can generate a cronjob using the website https://crontab-generator.org/ (use a space as command) and copy the five first “words” 
 > Ex : `* * */5 * *` means every 5 days
+Set the actions you want to be delayed in the block
+***
+
+#### « Excuter » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/D20EB9B2-2F6E-4F0E-A9A6-39833C81A339.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
+
+Allows you to execute a command and get its response in the __`réponse`__ and in case of an error, the __`erreur`__ variable will hold the answer.
+
+‼️ __don’t rename those variables and never use them outside the block__ ‼️ 
+⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
 ***
