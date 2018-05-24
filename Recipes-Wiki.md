@@ -108,6 +108,15 @@ Allows you to set a CronJob (an action that will be delayed). You can generate a
 Set the actions you want to be delayed in the block
 
 ***
+#### «le .../.../... à  ...:...:... {}» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/56004198-1970-4211-9383-D4604FF2986B.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
+
+Execute an action at a specific datetime.
+> Format : le Day/Month/Year à Hours:Minutes:Seconds
+Set the actions you want to be delayed in the block
+
+***
 #### « Après ... millisecondes {}» block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/7B388FFE-695B-4C30-A71E-8D7CC0555707.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
