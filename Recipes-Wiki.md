@@ -106,7 +106,7 @@ Allows you to execute a command and get its response in the __`réponse`__ varia
 
 Returns the value of the element within an Object.
 
-First argument must be an Object and the second one must be this block ...
+First argument must be an Object and the second one must be this block [« before »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
 
 ***
 
@@ -116,6 +116,6 @@ First argument must be an Object and the second one must be this block ...
 
 Must be use in the [return from object ](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) block.
 
-First argument must be a String (text) or variable and the second one can (not compulsory) be another of this block ( before) or nothing. The idea is to go deeper in the Object so if `hello` is in `world` wich in the Object `test` we will use go in the Object Test and then we will use this block with `world` then another of this block with `hello` and nothing after
+First argument must be a String (text) or variable and the second one can (not compulsory) be another of this block ( before) or nothing. The idea is to go deeper in the Object so if `hello` is in `world` wich in the Object `test` we will use the Object Test and then we will use this block with `world` then another of this block with `hello` and nothing after
 
 ***
