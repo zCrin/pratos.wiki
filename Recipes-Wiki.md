@@ -96,7 +96,7 @@ Run code within the code every x milliseconds. Can be unset using the [« Suppr
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/C05F577D-BE34-4A18-A67F-874330A1C809.jpeg?raw=true"  id="logo" alt="logo" height="30px" >
 
-Allows you to remove an interval set [« Toutes les ... millisecondes {}»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki/_edit#toutes-les--millisecondes--block) block.
+Allows you to remove an interval set [« Toutes les ... millisecondes {}»](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#toutes-les--millisecondes--block) block.
 
 ***
 #### « requête ... {}» block
@@ -181,7 +181,16 @@ First argument is not compulsory but can only be [« ... »](https://github.com/
 
 To learn more about Objects : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object
 *** 
+#### « optional ... optional  ... » block
 
+<img src="https://github.com/zCrin/pratos_doc/blob/master/34C16303-BABA-4169-8822-4DD0F4B8A4EF.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Must be use in the [Objet(...) ](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) block.
+First input and first argument can be empty (not both).
+You can leave the second input empty and add another block like this one (« optional ... optional  ... ») if you want to add more property to an object.
+If you don’t leave the second input empty don’t use this block again in the last argument.
+
+***
 #### « return from Object » block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/B7D62027-DFDC-4B47-8655-0E832EB87E15.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
