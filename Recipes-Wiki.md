@@ -175,13 +175,13 @@ First argument is not compulsory but can only be [« ... »](https://github.com/
 To learn more about Objects : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object
 *** 
 
-#### « return from Object  » block
+#### « return from Object » block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/B7D62027-DFDC-4B47-8655-0E832EB87E15.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
 
 Returns the value of the element within an Object.
 
-First argument must be an Object and the second one must be this block [« before »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
+First argument must be an Object( or variable that can be an Object) and the second one must be this block [« before »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#before--block)
 
 ***
 
@@ -192,5 +192,15 @@ First argument must be an Object and the second one must be this block [« befor
 Must be use in the [return from object ](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) block.
 
 First argument must be a String (text) or variable and the second one can (not compulsory) be another of this block ( before) or nothing. The idea is to go deeper in the Object so if `hello` is in `world` wich in the Object `test` we will use the Object Test and then we will use this block with `world` then another of this block with `hello` and nothing after.
+
+***
+
+#### « delete ..  » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/3F33E8FA-53AC-447D-BDE4-3ACA1BF6B163.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+delete an entry of an Object ( see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete).
+
+First argument should be the [« return from Object »](https://github.com/zCrin/pratos/wiki/Recipes-Wiki#return-from-object--block) associated with a 
 
 ***
