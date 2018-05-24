@@ -50,7 +50,21 @@ Allows you to write in the console (in the file access.log) the content of a var
 Allows you to remove an interval set with the previous block.
 
 ***
+#### « requête » block
 
+<img src="https://github.com/zCrin/pratos_doc/blob/master/B9630C36-DB6F-4A1A-A7C9-292248C416E6.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Allows you to make a request to an URI. _The first argument must be an Object_
+
+You can learn more about this at https://www.npmjs.com/package/request
+
+First, prepare an object with at least the URI you want to fetch and the method (POST, GET, PUT).
+
+Then you will be able to find the answer in the in the new variable __`requestAnswer`__.
+
+‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
+
+***
 #### « Tous les  » block
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/D84C5467-2099-4040-8D9E-22918E9A7635.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
@@ -67,5 +81,6 @@ Set the actions you want to be delayed in the block
 Allows you to execute a command and get its response in the __`réponse`__ variable and in case of an error, the __`erreur`__ variable will hold the answer.
 
 ‼️ __don’t rename those variables and never use them outside the block__ ‼️ 
+
 ⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
 ***
