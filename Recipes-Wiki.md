@@ -6,8 +6,6 @@ Pratos allows you to create automation ! Go in the section **Settings>Recipes** 
 
 ### Category : Homebridge
 
-***
-
 #### « Allumer » and « Éteindre » blocks  
 
 <img src="https://github.com/zCrin/pratos_doc/blob/master/turnOn.png?raw=true"  id="logo" alt="logo" height="40px" ><img src="https://github.com/zCrin/pratos_doc/blob/master/turnOff.png?raw=true"  id="logo" alt="logo" height="40px" > 
@@ -16,4 +14,42 @@ If homebridge is correctly configured, you can pick a switchable device in the l
 You only have to choose the object name from the list and be careful not to change it in config.json of homebridge.
 
 Remember in French _Allumer = Turn On_ and _Eteindre = Turn Off_
+***
+#### « état de » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/E1E6C140-F421-4298-9D17-20065C569F6A.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
+
+This block is used to return the state of any object. The result can be found in the new variable __`state`__.
+
+‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
+
+***
+### Category : Pratos
+
+#### « Pratos : » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/E5B1A0AB-F403-4B3E-BB9F-1FF95EC9FEA1.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+You can pick from the list an action that Pratos will execute.
+
+***
+
+### Category : Others
+
+#### « Afficher » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/F2CE1876-3B25-48CF-80AB-EB6305938890.jpeg?raw=true"  id="logo" alt="logo" height="40px" >
+
+Allows you to write in the console (in the file access.log) the content of a variable or a text, Object...
+
+***
+
+#### « Tous les  » block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/D84C5467-2099-4040-8D9E-22918E9A7635.jpeg?raw=true"  id="logo" alt="logo" height="90px" >
+
+Allows you to set a CronJob (an action that will be delayed). You can generate a cronjob using the website
+
+https://crontab-generator.org/ (use a space as command) and copy the five first “words” 
+> Ex : `* * */5 * *` means every 5 days
 ***
