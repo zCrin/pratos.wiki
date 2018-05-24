@@ -5,7 +5,9 @@ Pratos allows you to create automation ! Go in the section **Settings>Recipes** 
 ## Blocks use :
 
 ### Category : Homebridge
-#### « Allumer » and « Éteindre » blocks
+#### « Allumer » and « Éteindre » blocks  
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/turnOn.png?raw=true"  id="logo" alt="logo" width="20%" ><img src="https://github.com/zCrin/pratos_doc/blob/master/turnOff.png?raw=true"  id="logo" alt="logo" width="20%" > 
 If homebridge is correctly configured, you can pick a switchable device in the list `OPTIONNAME`. 
 
 Remember in French _Allumer = Turn On_ and _Eteindre = Turn Off_
