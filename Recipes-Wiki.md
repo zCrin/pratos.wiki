@@ -116,6 +116,24 @@ Allows you to execute a command and get its response in the __`réponse`__ varia
 
 ⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
 ***
+
+#### « Quand ... à vitesse ... reçoit des données  {}» block
+
+<img src="https://github.com/zCrin/pratos_doc/blob/master/6EC935CE-0FC2-47DA-8BA7-B8AF803BC161.jpeg?raw=true"  id="logo" alt="logo" height="70px" >
+
+Allows you to listen to a serial port of your Pratos server.
+First parameter is the location of where to listen
+> ex : `/dev/atty/ATM0`
+
+The second argument is the transmission speed/baud rate (a wrong transmission speed will output unexpected characters)
+> ex : `9600` for many Arduinos
+
+You’ll find all the data in the new __`data`__ variable.
+
+‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
+
+⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
+***
 ### Category : Object (JS)
 
 #### « return from Object  » block
