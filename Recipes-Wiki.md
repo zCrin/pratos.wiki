@@ -132,7 +132,7 @@ You’ll find all the data in the new __`data`__ variable.
 
 ‼️ __don’t rename this variable and never use it outside the block__ ‼️ 
 
-⚠️ You must know what you are doing with this command, it can break Pratos server ⚠️
+⚠️ An error might be output if something already listen to this device.
 ***
 ### Category : Object (JS)
 
